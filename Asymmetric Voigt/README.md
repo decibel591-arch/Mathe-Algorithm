@@ -21,10 +21,16 @@ $`
   \Delta x_{\mathrm{shf}}\approx \sqrt{\pi} \sigma_{g} \sigma_{\mathrm{df}} \sigma_{\mathrm{av}}/(\pi\sigma_{g}^2+2 \sigma_{\mathrm{df}}^2)
 `$
 
+<!--   \Delta x_{\mathrm{shf}}\approx \sqrt{\pi} \sigma_{g} \sigma_{\mathrm{df}} \sigma_{\mathrm{av}}/(\pi\sigma_{g}^2+2 \sigma_{\mathrm{df}}^2)--!>
+
+
 The latter is found to be more accurate using AI and a numerical comparison.  
 
 This shift and lineshape was used in the earlier publication "A core-level electron spectroscopy study of gas-phase 1,2,3-benzotriazole and methyl derivatives" Sven Bölke, Christophe Nicolas, John Bozek, Heiko Peisert and David R. Batchelor
 Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 
+$\text{√}x$. 
+
+<!-- This is a comment and will not be displayed -->
 
 
