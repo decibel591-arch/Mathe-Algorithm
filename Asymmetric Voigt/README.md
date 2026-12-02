@@ -4,7 +4,7 @@
   An "Asymmetric Voigt" profile  is obtained by substituting a Gaussian width defined by 
   
  $`
-  \sigma(x) = \sigma_{\mathrm{av}}+\sigma_{\mathrm{df}}/2-\sigma_{\mathrm{df}}\left[ 1-\rm{erfc}(\frac{x}{\sigma_{g})})/2 \right]
+  \sigma(x) = \sigma_{\mathrm{av}}+\sigma_{\mathrm{df}}/2-\sigma_{\mathrm{df}}\left[ 1-\rm{erfc}(\frac{x}{\sigma_{g}})/2 \right]
 `$
 
   in the Voigt function.  Where  $`\sigma_{\mathrm{av}}`$ is the average of the limiting values and $`\sigma_{\mathrm{df}}`$ the difference.  
