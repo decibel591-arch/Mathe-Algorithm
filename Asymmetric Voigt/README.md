@@ -9,19 +9,22 @@
 
   in the Voigt function.  Where  $`\sigma_{\mathrm{av}}`$ is the average of the limiting values and $`\sigma_{\mathrm{df}}`$ the difference.  
   
-  For small $`\sigma_{\mathrm{df}}`$ the shift in peak maximum (from Grok, Claude and ChatGPT) is given by
+  For small $`\sigma_{\mathrm{df}}`$ the leading shift in peak maximum (from Grok, Claude and ChatGPT) is given by
 
 $`
-  \Delta x_{\mathrm{shf}}\approx +\sigma_{\mathrm{df}}/2-\sigma_{\mathrm{df}}\left[ 1-\rm{erfc}(\frac{x}{\sigma_{g}})/2 \right]
-  `$
+  \Delta x_{\mathrm{shf}}\approx \sigma_{\mathrm{df}} \sigma_{\mathrm{av}}/(\sqrt{\pi}\sigma_{g})
+`$
   
-  Convolution with a $\sigma$-independent Lorentzian commutes with $\partial_\sigma$ and $\partial_x^2$, so the same identity holds for the full Voigt profile: $V_\sigma = \sigma _{av}$, independent of $\gamma$. Hence
+  Using Mathematica and a series expansion of the derivative the peak shift was given by
+  
+  $`
+  \Delta x_{\mathrm{shf}}\approx \sqrt{\pi} \sigma_{g} \sigma_{\mathrm{df}} \sigma_{\mathrm{av}}/(\pi\sigma_{g}^2+2 \sigma_{\mathrm{df}}^2)
+`$
 
-This sentence uses $\` and \`$ delimiters to show math inline: 
+The latter is found to be more accurate using AI and a numerical comparison.  
 
-$`\sqrt{3x-1}+(1+x)^2`$
-
-
+This shift was used in the earlier publication "A core-level electron spectroscopy study of gas-phase 1,2,3-benzotriazole and methyl derivatives" Sven Bölke, Christophe Nicolas, John Bozek, Heiko Peisert and David R. Batchelor
+Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 
 
 
