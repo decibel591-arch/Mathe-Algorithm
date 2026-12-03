@@ -35,7 +35,11 @@ Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 <br><br>
 
 <a href="https://github.com/user-attachments/files/35801060/asymmetric_voigt.py">Download</a> Python3 Code implementation with fit example<img width="800" height="500" alt="Figure_1" src="https://github.com/user-attachments/assets/fad6b02e-6427-4cb8-8174-a23e2165b884" />
-<br>nb. the above does not include correction for the peak maximum
+<br>Nb. the above does not include correction for the peak maximum
+
+<br><br>
+
+ChatGPT, finds, without the noise, the peak max at 0.096739844644 eV and calculates the two peak max from above as 0.1057855469 eV and 0.0970933025.  
 
 
 
