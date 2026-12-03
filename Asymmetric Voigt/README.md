@@ -36,7 +36,8 @@ Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 Implementation from ChatGPT and Python 3.  
 <br>
 
-<br>[Download Python3 Code implementation with fit example](https://github.com/user-attachments/files/35801060/asymmetric_voigt.py)
+<br>
+<[Download Python3 Code implementation with fit example](https://github.com/user-attachments/files/35801060/asymmetric_voigt.py)</>
 
 <img width="800" height="500" alt="Figure_1" src="https://github.com/user-attachments/assets/fad6b02e-6427-4cb8-8174-a23e2165b884" />
 
