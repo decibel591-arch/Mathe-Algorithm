@@ -1,4 +1,4 @@
-i# "Asymmetric Voigt"
+# "Asymmetric Voigt"
   The Voigt profile is often used for spectral peak fitting.  However, many peaks are asymmetric.  
 
   An "Asymmetric Voigt" profile  is obtained by substituting a Gaussian width defined by 
@@ -39,30 +39,8 @@ Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 
 <br><br>
 
-ChatGPT, finds numerically, without the noise, the peak max at 0.096739844644 eV and calculates the two peak max from above as 0.1057855469 eV and 0.0970933025.  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<!--ChatGPT, finds numerically, without the noise, the peak max at 0.096739844644 eV and calculates the two peak max from above as 0.105785 and 0.0970933025.--!>
+ChatGPT says.  The peak max is at 0.09673 (found numerically without the noise contribution) and calculates the two peak max from above as 0.10578 and 0.09709.
 
 <!-- This is a comment and will not be displayed -->
 
