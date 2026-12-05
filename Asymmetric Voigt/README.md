@@ -26,18 +26,17 @@ The latter is found to be more accurate using AI and a numerical comparison.
 
 <br>
 <br>
-
      
   This shift and lineshape was used in the earlier publication "A core-level electron spectroscopy study of gas-phase 1,2,3-benzotriazole and methyl derivatives" Sven Bölke, Christophe Nicolas, John Bozek, Heiko Peisert and David R. Batchelor
 Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 <br><br>
  https://doi.org/10.3762/bjnano.17.88
 <br>and Support Information <br>
-https://www.beilstein-journals.org/bjnano/articles/17/88/downloads#suppInfo
+ https://www.beilstein-journals.org/bjnano/articles/17/88/downloads#suppInfo
 <br>
 <br>
 
-<a href="https://github.com/user-attachments/files/35801060/asymmetric_voigt.py">Download</a> Python3 Code implementation with fit example<img width="800" height="500" alt="Figure_1" src="https://github.com/user-attachments/assets/fad6b02e-6427-4cb8-8174-a23e2165b884" />
+<a href="https://github.com/user-attachments/files/35801060/asymmetric_voigt.py">Download CHAT's</a> Python3 Code implementation with fit example<img width="800" height="500" alt="Figure_1" src="https://github.com/user-attachments/assets/fad6b02e-6427-4cb8-8174-a23e2165b884" />
 <br>Nb. the above does not include correction for the peak maximum
 
 <br><br>
