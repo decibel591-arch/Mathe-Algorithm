@@ -33,8 +33,7 @@ Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
  https://doi.org/10.3762/bjnano.17.88
 <br>and Support Information <br>
  https://www.beilstein-journals.org/bjnano/articles/17/88/downloads#suppInfo
-<br>
-<br>
+<br><br>
 
 <a href="https://github.com/user-attachments/files/35801060/asymmetric_voigt.py">Download CHAT gpt's</a> Python3 Code implementation with fit example<img width="800" height="500" alt="Figure_1" src="https://github.com/user-attachments/assets/fad6b02e-6427-4cb8-8174-a23e2165b884" />
 <br> The above does not include correction for the peak maximum
@@ -45,7 +44,11 @@ Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 ChatGPT says.  The peak max is at 0.09673 (found numerically without the noise contribution) and calculates the two peak max from above as 0.10578 and 0.09709.  <br><br> From Grok and ChatGPT the FWHM and mean are found as <br><br>
 
 <!-- This is a comment and will not be displayed  -->
-<!--
+
+
+
+```math
+\begin{aligned}
 f_V^{\mathrm{asym}}
 &\approx
 \frac{\sigma_{\mathrm{av}}}{4\Bigl[\sigma_{\mathrm{av}}^{2}-\bigl(\tfrac12\sigma_{\mathrm{df}}\bigr)^{2}\Bigr]}
@@ -69,6 +72,38 @@ f_V^{\mathrm{asym}}
 \sqrt{\Gamma^{2}+32\ln 2\Bigl(\sigma_{\mathrm{av}}+\tfrac12\sigma_{\mathrm{df}}\Bigr)^{2}}
 \Biggr]
 \sigma_{\mathrm{df}}
+\Biggr\}.
+\end{aligned}
+```
+
+$`
+hallo
+`$
+<!--
+f_V^{\mathrm{asym}}
+\approx
+\frac{\sigma_{\mathrm{av}}}{4\Bigl[\sigma_{\mathrm{av}}^{2}-\bigl(\tfrac12\sigma_{\mathrm{df}}\bigr)^{2}\Bigr]}
+\times
+\Biggl\{
 \\[0.6em]
+
+
+&\quad
+\Biggl[
+2\Gamma
++ \sqrt{\Gamma^{2}+32\ln 2\Bigl(\sigma_{\mathrm{av}}-\tfrac12\sigma_{\mathrm{df}}\Bigr)^{2}}
++ \sqrt{\Gamma^{2}+32\ln 2\Bigl(\sigma_{\mathrm{av}}+\tfrac12\sigma_{\mathrm{df}}\Bigr)^{2}}
+\Biggr]
+\sigma_{\mathrm{av}}
+\\[0.8em]
+&\quad
++
+\tfrac12
+\Biggl[
+\sqrt{\Gamma^{2}+32\ln 2\Bigl(\sigma_{\mathrm{av}}-\tfrac12\sigma_{\mathrm{df}}\Bigr)^{2}}
+-
+\sqrt{\Gamma^{2}+32\ln 2\Bigl(\sigma_{\mathrm{av}}+\tfrac12\sigma_{\mathrm{df}}\Bigr)^{2}}
+\Biggr]
+\sigma_{\mathrm{df}}
 &\Biggr\}
 --!>
