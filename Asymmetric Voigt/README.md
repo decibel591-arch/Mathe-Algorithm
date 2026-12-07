@@ -49,7 +49,7 @@ ChatGPT says.  The peak max is at 0.09673 (found numerically without the noise c
 
 ```math
 \begin{aligned}
-f_V^{\mathrm{asym}}
+\mathrm{FWHM}
 &\approx
 \frac{\sigma_{\mathrm{av}}}{4\Bigl[\sigma_{\mathrm{av}}^{2}-\bigl(\tfrac12\sigma_{\mathrm{df}}\bigr)^{2}\Bigr]}
 \times
