@@ -42,7 +42,7 @@ Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 <br><br>
 
 <!--ChatGPT, finds numerically, without the noise, the peak max at 0.096739844644 eV and calculates the two peak max from above as 0.105785 and 0.0970933025.--!>
-ChatGPT says.  The peak max is at 0.09673 (found numerically without the noise contribution) and calculates the two peak max from above as 0.10578 and 0.09709.
+ChatGPT says.  The peak max is at 0.09673 (found numerically without the noise contribution) and calculates the two peak max from above as 0.10578 and 0.09709.  <br><br> From Grok and ChatGPT the FWHM and mean are found as <br><br>
 
 <!-- This is a comment and will not be displayed  -->
 <!--
