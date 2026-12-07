@@ -45,5 +45,30 @@ Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 ChatGPT says.  The peak max is at 0.09673 (found numerically without the noise contribution) and calculates the two peak max from above as 0.10578 and 0.09709.
 
 <!-- This is a comment and will not be displayed  -->
-
-
+<!--
+f_V^{\mathrm{asym}}
+&\approx
+\frac{\sigma_{\mathrm{av}}}{4\Bigl[\sigma_{\mathrm{av}}^{2}-\bigl(\tfrac12\sigma_{\mathrm{df}}\bigr)^{2}\Bigr]}
+\times
+\Biggl\{
+\\[0.6em]
+&\quad
+\Biggl[
+2\Gamma
++ \sqrt{\Gamma^{2}+32\ln 2\Bigl(\sigma_{\mathrm{av}}-\tfrac12\sigma_{\mathrm{df}}\Bigr)^{2}}
++ \sqrt{\Gamma^{2}+32\ln 2\Bigl(\sigma_{\mathrm{av}}+\tfrac12\sigma_{\mathrm{df}}\Bigr)^{2}}
+\Biggr]
+\sigma_{\mathrm{av}}
+\\[0.8em]
+&\quad
++
+\tfrac12
+\Biggl[
+\sqrt{\Gamma^{2}+32\ln 2\Bigl(\sigma_{\mathrm{av}}-\tfrac12\sigma_{\mathrm{df}}\Bigr)^{2}}
+-
+\sqrt{\Gamma^{2}+32\ln 2\Bigl(\sigma_{\mathrm{av}}+\tfrac12\sigma_{\mathrm{df}}\Bigr)^{2}}
+\Biggr]
+\sigma_{\mathrm{df}}
+\\[0.6em]
+&\Biggr\}
+--!>
