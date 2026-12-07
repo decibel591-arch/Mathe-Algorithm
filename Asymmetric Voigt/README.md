@@ -75,10 +75,38 @@ f_V^{\mathrm{asym}}
 \Biggr\}.
 \end{aligned}
 ```
+and
 
-$`
-hallo
-`$
+```math
+\begin{aligned}
+\bar{x}_{PV}^{(1)}
+={}&-\frac{\sigma_{\rm df}\sigma_{\rm av}}
+{\sqrt{\pi(2\sigma_{\rm av}^{2}+\sigma_g^{2})}}
+\\[6pt]
+&\times\Bigg\{
+\left[
+1+
+\frac{\sigma_g^{2}}{2\sigma_{\rm av}^{2}+\sigma_g^{2}}
+\left(
+1+\frac{2\gamma^{2}}
+{2\sigma_{\rm av}^{2}+\sigma_g^{2}}
+\right)
+\right]
+\\
+&\quad\times
+\exp\left(
+\frac{\gamma^{2}}
+{2\sigma_{\rm av}^{2}+\sigma_g^{2}}
+\right)
+\mathrm{erfc}\left(
+\frac{\gamma}
+{\sqrt{2\sigma_{\rm av}^{2}+\sigma_g^{2}}}
+\right)
+-\frac{2\sigma_g^{2}\gamma}
+{\sqrt{\pi}(2\sigma_{\rm av}^{2}+\sigma_g^{2})^{3/2}}
+\Bigg\}.
+\end{aligned}
+```
 <!--
 f_V^{\mathrm{asym}}
 \approx
