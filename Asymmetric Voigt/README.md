@@ -9,6 +9,7 @@
 
   in the Voigt function.  Where  $`\sigma_{\mathrm{av}}`$ is the average of the limiting values and $`\sigma_{\mathrm{df}}`$ the difference.  
   <br><br>
+  implementation with 
   <br><br>
   For small $`\sigma_{\mathrm{df}}`$ the leading shift in peak maximum (from Grok, Claude and ChatGPT) is given by
 
@@ -24,10 +25,7 @@ $`
 <!--   \Delta x_{\mathrm{shf}}\approx \sqrt{\pi} \sigma_{g} \sigma_{\mathrm{df}} \sigma_{\mathrm{av}}/(\pi\sigma_{g}^2+2 \sigma_{\mathrm{df}}^2)--!>
 
 The latter is found to be more accurate using AI and a numerical comparison.  
-
-<br>
-<br>
-     
+<br><br>     
   This shift and lineshape was used in the earlier OPEN access publication "A core-level electron spectroscopy study of gas-phase 1,2,3-benzotriazole and methyl derivatives" Sven Bölke, Christophe Nicolas, John Bozek, Heiko Peisert and David R. Batchelor
 Beilstein J. Nanotechnol. 2026, 17, 1282–1289. doi:10.3762/bjnano.17.88
 <br><br>
