@@ -9,7 +9,7 @@
 
   in the Voigt function.  Where  $`\sigma_{\mathrm{av}}`$ is the average of the limiting values and $`\sigma_{\mathrm{df}}`$ the difference.  
   <br>
-[asymmetric_voigt_slider.py](https://github.com/user-attachments/files/36206395/asymmetric_voigt_slider.py)
+Download ChatGPT's Python visulisation with sliders [asymmetric_voigt_slider.py](https://github.com/user-attachments/files/36206395/asymmetric_voigt_slider.py) ,     $`\sigma_{\mathrm{av}}`$ is fixed at 0.5.  
 <br><br>
   For small $`\sigma_{\mathrm{df}}`$ the leading shift in peak maximum (from Grok, Claude and ChatGPT) is given by
 
