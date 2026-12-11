@@ -9,7 +9,7 @@
 
   in the Voigt function.  Where  $`\sigma_{\mathrm{av}}`$ is the average of the limiting values and $`\sigma_{\mathrm{df}}`$ the difference.  
   <br>
-[Download Python visualization of peak](https://github.com/decibel591-arch/Mathe-Algorithm/raw/refs/heads/main/Asymmetric%20Voigt/asymmetric_voigt_slider.py?download=1)  <br><br>
+[Download Python visualization of peak](https://github.com/decibel591-arch/Mathe-Algorithm/raw/refs/heads/main/Asymmetric%20Voigt/asymmetric_voigt_slider.py)<br><br>
   For small $`\sigma_{\mathrm{df}}`$ the leading shift in peak maximum (from Grok, Claude and ChatGPT) is given by
 
 $`
