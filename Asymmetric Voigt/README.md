@@ -92,8 +92,8 @@ and
 \Bigg\}.
 \end{aligned}
 ```
-
-From Grok and Claude define a relative asymmetry as 
+<br><br>
+From Grok and Claude defining a relative asymmetry as 
 ```math
   \alpha=\frac{\sigma_{\mathrm{df}}}{\sigma_{\mathrm{av}}}.
 ```
@@ -109,7 +109,6 @@ the integral, area, of the Voigt function can be expressed as a Taylor expansion
   +
   \mathcal{O}(\alpha^6).
 ```
-odd powers in the series are zero as the perturbation of the width is an odd function
-
-
+<br>
+odd powers in the expansion are zero as the perturbation of the width is an odd function.  So no linear only quadratic and quartic terms remain.  For the values used above the error is less than 0.5%
 
