@@ -92,3 +92,24 @@ and
 \Bigg\}.
 \end{aligned}
 ```
+
+From Grok and Claude define a relative asymmetry as 
+```math
+  \alpha=\frac{\sigma_{\mathrm{df}}}{\sigma_{\mathrm{av}}}.
+```
+the integral, area, of the Voigt function can be expressed as a Taylor expansion 
+```math
+ I(\alpha)
+  =
+  1
+  +
+  c_2'\,\alpha^2
+  +
+  c_4'\,\alpha^4
+  +
+  \mathcal{O}(\alpha^6).
+```
+odd powers in the series are zero as the perturbation of the width is an odd function
+
+
+
