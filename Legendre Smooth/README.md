@@ -1,3 +1,4 @@
+[GrkImprvdLgndrSmth.py](https://github.com/user-attachments/files/36287290/GrkImprvdLgndrSmth.py)
 # Sliding Legendre window
 
 Uses a sliding window of a Legendre polynomial fit.  
@@ -30,7 +31,7 @@ This is not the case for a sliding TopHat: The peaks start to broaden and reduce
 
 Python script command
 
-     Python3 LgndrSmth.py "trial.dta" 3 5
+     Python3 LgndrSmth.py "trial.dta" 5 11
 
 <img width="500" height="350" alt="PythonFigure" src="https://github.com/user-attachments/assets/09db6160-b472-463c-95e7-7c894f1e383f" />
 
@@ -43,4 +44,5 @@ The code fits a sum of Legendre polynomials to a sliding data window.  The polyn
 Groks improved Python script
 
      Python3 GrkImprvdLgndrSmth.py "trial.dta" 3 5
+
 
