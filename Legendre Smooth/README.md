@@ -45,7 +45,9 @@ Groks improved Python script
 
      Python3 GrkImprvdLgndrSmth.py "trial.dta" 4 11 
 
-[GrkImprvdLgndrSmth.py](https://github.com/user-attachments/files/36287396/GrkImprvdLgndrSmth.py)
+Download [GrkImprvdLgndrSmth.py](https://github.com/user-attachments/files/36287396/GrkImprvdLgndrSmth.py)
+
+<img width="1200" height="600" alt="Fig1b" src="https://github.com/user-attachments/assets/3a6051c8-5c3d-4f12-93ad-5a18b5056c1e" />
 
 
 
