@@ -43,6 +43,9 @@ The code fits a sum of Legendre polynomials to a sliding data window.  The polyn
 <br><br>
 Groks improved Python script
 
-     Python3 GrkImprvdLgndrSmth.py "trial.dta" 3 5
+     Python3 GrkImprvdLgndrSmth.py "trial.dta" 4 11 
+
+[GrkImprvdLgndrSmth.py](https://github.com/user-attachments/files/36287396/GrkImprvdLgndrSmth.py)
+
 
 
