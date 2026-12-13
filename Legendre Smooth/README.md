@@ -37,3 +37,7 @@ Python script command
 ## Algorhythm  
 
 The code fits a sum of Legendre polynomials to a sliding data window.  The polynomial coefficients are calculated from a simple Simpsons rule integration.  
+<br><br>
+<br><br>
+<br><br>
+
