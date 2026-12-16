@@ -24,3 +24,6 @@ first argument is file with data, second argument defines the fit window (size 5
 
     Python3 LgndrMax.py "trial.dta" 5 143
 
+Download Chat and Grok improved routine a better treatment of errors
+
+
