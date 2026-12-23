@@ -118,7 +118,8 @@ The above does not include an extrinsic loss background, for example a Doniach-Å
 metal.  The figure shows 
 such a line shape fitted with an Asymmetric Voigt plus a phenomenological loss.  
 
-<img width="900" height="800" alt="DsAvGssDecay" src="https://github.com/user-attachments/assets/cecb0477-b723-4451-999c-fae4f21693eb" />
+<img width="900" height="800" alt="DsAvGssDecay" src="https://github.com/user-attachments/assets/04c8b507-e937-4d72-9229-28d199e5ebaf" />
+<br><br>
 
 Download code chiefly from Claude (also Chat and Grok).  
 [DsAvGssDecay.py](https://github.com/user-attachments/files/36761487/DsAvGssDecay.py)
