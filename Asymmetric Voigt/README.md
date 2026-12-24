@@ -118,11 +118,13 @@ odd powers in the expansion are zero as the perturbation of the width is an odd 
 
 The above does not include an extrinsic loss background, for example a Doniach-Šunjić line shape with loss as in a 
 metal.  The figure shows 
-such a line shape fitted with an Asymmetric Voigt plus a simple phenomenological loss: A Shirley background does not work
-<img width="900" height="800" alt="DsAvGssDecay" src="https://github.com/user-attachments/assets/04c8b507-e937-4d72-9229-28d199e5ebaf" />
+such a line shape fitted with an Asymmetric Voigt plus extrisic loss as described by Hesse/Tougaard: A Shirley background does not work, note that Hesse parameter is pushed to zero. 
+
+<img width="900" height="800" alt="DsAvGssTgrdHssa" src="https://github.com/user-attachments/assets/febd70dc-358c-478a-b8d6-386f69abb2c2" />
 <br><br>
 
-Download code chiefly from Claude (also Chat and Grok) [DsAvGssDecay.py](https://github.com/user-attachments/files/36761487/DsAvGssDecay.py)
+Download code chiefly from Claude (also Chat and Grok) [DsAvGssTgrdHssFt.py](https://github.com/user-attachments/files/36818822/DsAvGssTgrdHssFt.py)
+
 
 
 
