@@ -111,13 +111,14 @@ the integral, area, of the Voigt function can be expressed as a Taylor expansion
 ```
 <br>
 odd powers in the expansion are zero as the perturbation of the width is an odd function.  So no linear only quadratic and quartic terms remain.  For the values used above the error is less than 0.5%
+<br><br>
+<br><br>
 
-# "Extrinsic loss". 
+# "Extrinsic loss" 
 
 The above does not include an extrinsic loss background, for example a Doniach-Šunjić line shape with loss as in a 
 metal.  The figure shows 
-such a line shape fitted with an Asymmetric Voigt plus a simple phenomenological loss: A Shirley background does not work.    
-
+such a line shape fitted with an Asymmetric Voigt plus a simple phenomenological loss: A Shirley background does not work
 <img width="900" height="800" alt="DsAvGssDecay" src="https://github.com/user-attachments/assets/04c8b507-e937-4d72-9229-28d199e5ebaf" />
 <br><br>
 
