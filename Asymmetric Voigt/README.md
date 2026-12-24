@@ -116,7 +116,7 @@ odd powers in the expansion are zero as the perturbation of the width is an odd 
 
 The above does not include an extrinsic loss background, for example a Doniach-Šunjić line shape with loss as in a 
 metal.  The figure shows 
-such a line shape fitted with an Asymmetric Voigt plus a phenomenological loss.  
+such a line shape fitted with an Asymmetric Voigt plus a phenomenological loss: A Shirley background does not work.    
 
 <img width="900" height="800" alt="DsAvGssDecay" src="https://github.com/user-attachments/assets/04c8b507-e937-4d72-9229-28d199e5ebaf" />
 <br><br>
