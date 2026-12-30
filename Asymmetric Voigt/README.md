@@ -1,3 +1,7 @@
+💬 **Have questions or suggestions to the repository?**
+[Then put them here](../../discussions)
+
+
 # "Asymmetric Voigt"
   The Voigt profile is often used for spectral peak fitting.  However, many peaks are asymmetric.  
 
