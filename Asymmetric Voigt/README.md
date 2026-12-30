@@ -1,5 +1,5 @@
 💬 **Have questions or suggestions about the repository?**
-[Then put them here](https://github.com/Mathe-Algorithm/Asymmetric%20Voigt/discussions)
+[Then put them here](https://github.com/decibel591-arch/discussions)
 
 # "Asymmetric Voigt"
   The Voigt profile is often used for spectral peak fitting.  However, many peaks are asymmetric.  
