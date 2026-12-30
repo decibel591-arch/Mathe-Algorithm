@@ -1,5 +1,5 @@
 💬 **Have questions or suggestions about the repository?**
-click on decibel-arch top left scroll down to "Welcome to Decibel" and congratulate yourself
+click on decibel591-arch top left scroll down to "Welcome to Decibel" and congratulate yourself
 
 # "Asymmetric Voigt"
   The Voigt profile is often used for spectral peak fitting.  However, many peaks are asymmetric.  
